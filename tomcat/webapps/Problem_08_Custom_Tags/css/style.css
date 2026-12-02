@@ -1,0 +1,53 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fb;
+    color: #1e293b;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+.header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    padding: 24px 30px;
+    text-align: center;
+}
+
+.header h1 { margin: 0; font-size: 1.5rem; }
+.header p { margin: 6px 0 0; opacity: 0.9; font-size: 0.9rem; }
+
+.content { padding: 30px; }
+
+.tag-card {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 5px solid #2563eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.tag-card h2 { margin: 0 0 8px; color: #1e3a8a; }
+.tag-card .dept { margin: 4px 0; color: #334155; }
+.tag-card .msg { margin: 10px 0 0; font-style: italic; color: #1d4ed8; }
+
+.java-tag-banner {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 16px 20px;
+    text-align: center;
+}
+
+.java-tag-banner h3 { margin: 0 0 6px; color: #1e3a8a; }
+.java-tag-banner p { margin: 0; color: #475569; }
